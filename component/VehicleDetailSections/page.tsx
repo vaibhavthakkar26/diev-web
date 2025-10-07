@@ -6,6 +6,7 @@ import BatteryInfo from "./BatteryInfoSection/page";
 import TestDriveCTA from "./TestDriveCTA/page";
 import TopUpVehicle from "./TopUpVehicle/page";
 import { Vehicle } from "../lib/vehicleData";
+import VariantSection from "./VariantSection/page";
 
 interface VehicleDetailSectionsProps {
   vehicle: Vehicle;
@@ -20,6 +21,7 @@ const VehicleDetailSections: React.FC<VehicleDetailSectionsProps> = ({ vehicle }
       <SpecificationSection
         specificationImages={vehicle?.specificationImages ?? []}
       />
+      <VariantSection />
       <FeaturesSection vehicle={vehicle} />
       <TopUpVehicle />
       <BatteryInfo />
